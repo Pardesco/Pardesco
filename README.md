@@ -7,13 +7,13 @@
 
 <h3 align="center">Randall Morgan</h3>
 <p align="center">
-  <b>Design engineer.</b> I build and ship products solo, AI-assisted.<br/>
-  <sub>Desktop apps &middot; browser tools &middot; 3D software &middot; every one of these is live and paid for</sub>
+  <b>AI engineer.</b> I build tools for running AI agents with a person in control.<br/>
+  <sub>Agent orchestration &middot; approval gates &middot; agent skills &middot; the products I ship with them</sub>
 </p>
 
 <p align="center">
-  <a href="https://pardesco.com">pardesco.com</a> &nbsp;·&nbsp;
-  <a href="https://laserburnai.com">laserburnai.com</a> &nbsp;·&nbsp;
+  <a href="https://studio.pardesco.com">studio.pardesco.com</a> &nbsp;·&nbsp;
+  <a href="https://pardesco.com">pardesco.com</a> (art) &nbsp;·&nbsp;
   <a href="https://x.com/pardesco_">@pardesco_</a>
 </p>
 
